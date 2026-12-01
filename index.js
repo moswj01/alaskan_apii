@@ -128,6 +128,10 @@ app.post('/login', (req, res) => {
 });
 // ...existing code...
 
+// Robux Sender (ต้องอยู่ก่อน CRUD ทั่วไป ไม่เช่นนั้น /api/:table จะรับคำขอไปก่อน)
+const createRobuxRoutes = require('./robuxRoutes');
+app.use('/api/robux', createRobuxRoutes());
+
 // CRUD: Read all (protected)
 app.get('/api/:table', authenticateToken, (req, res) => {
   const table = req.params.table;
