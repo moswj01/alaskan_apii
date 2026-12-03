@@ -90,6 +90,7 @@ function createRobuxRoutes(env = process.env) {
       method: d.method,
       ready: Boolean(d.ready),
       eligibility: d.eligibility,
+      friendStatus: d.friendStatus,
       requiredPrice: d.requiredPrice,
     });
   });
